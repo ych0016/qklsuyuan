@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+
+# 运行时数据：包含各节点私钥、账本与状态，绝不能提交
+data/
+logs/
+
+# 由 npm run init 生成的创世配置（含各成员证书与公钥，与本地私钥成对）
+config/genesis.json
+
+# 截图与临时产物
+shots/
+.screenshots/
+.chrome-*
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

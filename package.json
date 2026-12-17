@@ -1,0 +1,39 @@
+{
+  "name": "ftz-blockchain-traceability",
+  "version": "1.0.0",
+  "private": true,
+  "description": "基于区块链的自贸港跨境商品溯源与存证系统（纯 Node.js 零依赖联盟链：PoA 共识 + P2P + Merkle + 数字签名 + RBAC + 通道隔离）",
+  "type": "commonjs",
+  "main": "backend/node.js",
+  "scripts": {
+    "init": "node scripts/init.js",
+    "reset": "node scripts/reset.js",
+    "node1": "node backend/node.js --node node1",
+    "node2": "node backend/node.js --node node2",
+    "node3": "node backend/node.js --node node3",
+    "node4": "node backend/node.js --node node4",
+    "node5": "node backend/node.js --node node5",
+    "chain3": "node backend/node.js --node node1 & node backend/node.js --node node2 & node backend/node.js --node node3",
+    "up": "node scripts/up.js",
+    "dev": "node scripts/dev.js",
+    "down": "node scripts/stop.js",
+    "status": "node scripts/status.js",
+    "demo": "node scripts/demo.js",
+    "selftest": "node scripts/selftest.js",
+    "fronttest": "node scripts/fronttest.js",
+    "e2e": "node scripts/e2e.js",
+    "test": "node scripts/selftest.js",
+    "stop": "node scripts/stop.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "blockchain",
+    "consortium-chain",
+    "traceability",
+    "ftz",
+    "PoA",
+    "merkle"
+  ]
+}
